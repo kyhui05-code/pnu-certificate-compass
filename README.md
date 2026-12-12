@@ -39,3 +39,19 @@
 ├── .env.example                  # API 환경 변수 설정 예시 파일
 ├── .gitignore                    # 보안 파일(.env) 및 캐시 업로드 제외 설정
 └── README.md                     # 프로젝트 설명 및 실행 가이드
+
+
+---
+
+## 3. 사용 외부 API 및 실행 방법
+
+* **필수 발급 API (실행 시 `.env` 파일에 설정 필요)**
+  1. **한국산업인력공단_국가자격 시험일정 조회 서비스** (공공데이터포털 `data.go.kr` 활용신청)
+  2. **한국산업인력공단_국가전문자격 시험 시행일정 정보** (공공데이터포털 `data.go.kr` 활용신청)
+  3. **Google Gemini API** (Google AI Studio 키 발급)
+  *(※ 통합 CSV 데이터셋은 '국가자격 종목 목록 정보' 및 '종목별 자격정보' API로 사전 구축되어 실행 시 별도 신청이 필요하지 않습니다.)*
+
+* **실행 방법**
+  1. 라이브러리 설치: `pip install -r requirements.txt`
+  2. 프로젝트 폴더 내 `.env` 파일 생성 후 API 키 입력 (`.env.example` 참고)
+  3. 실행: `streamlit run app.py`
